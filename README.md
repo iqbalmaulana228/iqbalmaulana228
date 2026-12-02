@@ -45,7 +45,12 @@ I'm an Informatics Engineering student interested in building useful software an
 | **[DocuFlow](https://github.com/iqbalmaulana228/DocuFlow)** | PDF workflow and document conversion application with an interactive interface. |
 | **[Daily Financial Tracker](https://github.com/iqbalmaulana228/daily-financial-tracker)** | Mobile-oriented personal finance tracker and visual summaries. |
 | **[Hand Tracking Simulation](https://github.com/iqbalmaulana228/handtrackingTest)** | Computer vision experiment using OpenCV and MediaPipe for hand tracking. |
-| **[OCR & AI experiments](https://github.com/iqbalmaulana228?tab=repositories)** | Prototypes exploring text extraction, image processing, and AI-powered workflows. |
+| **[HireFlow](https://github.com/iqbalmaulana228/HireFlow)** | Recruitment workspace with browser-based ATS resume parsing and candidate pipeline. |
+| **[FinBot AI](https://github.com/iqbalmaulana228/FinBot-AI)** | Personal finance dashboard with transaction ledger and WhatsApp integration. |
+| **[IDX Quant Autotrader](https://github.com/iqbalmaulana228/IDX-QUANT-AUTOTRADER)** | Indonesian equity research, backtesting, and paper-trading workspace. |
+| **[Gemclip](https://github.com/iqbalmaulana228/gemclip)** | Local YouTube-to-short-clips workflow with AI-assisted highlights. |
+| **[UltrantiSlop](https://github.com/iqbalmaulana228/UltrantiSlop)** | Modular quality skills for coding agents. |
+| **[OCR & AI experiments](https://github.com/iqbalmaulana228?tab=repositories)** | Prototypes exploring text extraction, image processing, and AI-assisted workflows. |
 
 ## Currently Exploring
 
